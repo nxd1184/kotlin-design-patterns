@@ -1,0 +1,106 @@
+#################### Gradle ####################
+.gradle/
+**/build/
+!gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# Gradle cache
+.gradle-cache/
+
+#################### Kotlin ####################
+.kotlin/
+*.kt.swp
+out/
+
+#################### Java ####################
+*.class
+*.jar
+*.war
+*.ear
+!gradle-wrapper.jar
+bin/
+target/
+
+#################### Logs ####################
+*.log
+logs/
+
+################# IntelliJ IDEA #################
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# IntelliJ IDEA - keep these
+!.idea/codeStyles/
+!.idea/inspectionProfiles/
+!.idea/runConfigurations/
+
+################### Eclipse ####################
+.metadata
+.settings/
+.classpath
+.project
+.loadpath
+.recommenders
+.apt_generated
+.factorypath
+tmp/
+*.tmp
+*.bak
+*~.nib
+local.properties
+
+##################### STS #######################
+.springBeans
+.sts4-cache
+
+################### NetBeans ####################
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+#################### VS Code ####################
+.vscode/
+*.code-workspace
+
+#################### macOS ####################
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+#################### Windows ####################
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+
+#################### Linux ####################
+*~
+.directory
+.Trash-*
+
+#################### Temporary Files ####################
+*.swp
+*.swo
+*~
+*.tmp
+*.temp
+*.bak
+*.backup
+
+#################### Test Output ####################
+test-output/
+test-results/
+*.hprof
+
+#################### Build Tools ####################
+.checkstyle
+datanucleus.log
